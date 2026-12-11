@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000"><defs>
+  <radialGradient id="mluz" cx="455" cy="505" r="390" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".28" stop-color="#D4F7FF"/><stop offset="1" stop-color="#16C8FF"/>
+  </radialGradient>
+  <radialGradient id="msombra" cx="455" cy="505" r="390" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#F5B8FF"/><stop offset=".18" stop-color="#D16BF5"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#3D5BFF"/>
+  </radialGradient>
+  <linearGradient id="mdgrad" x1="330" y1="765" x2="860" y2="235" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#00D4FF"/><stop offset=".5" stop-color="#3B82FF"/><stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="mograd" x1="-440" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#EC4899"/><stop offset=".45" stop-color="#8B5CF6"/><stop offset="1" stop-color="#00D4FF"/>
+  </linearGradient>
+  <clipPath id="matras"><rect x="-520" y="-320" width="1040" height="320"/></clipPath>
+  <clipPath id="mfrente"><rect x="-520" y="0" width="1040" height="320"/></clipPath>
+  <filter id="mbrillo" x="-25%" y="-25%" width="150%" height="150%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="18" result="b"/>
+    <feComponentTransfer in="b" result="b2"><feFuncA type="linear" slope="0.9"/></feComponentTransfer>
+    <feMerge><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs><g filter="url(#mbrillo)"><g class="orbita-atras"><g transform="translate(500,545) rotate(-18)"><path d="M-440,0 A440,128 0 1 0 440,0 A440,128 0 1 0 -440,0 Z M-424,-10 A424,100 0 1 0 424,-10 A424,100 0 1 0 -424,-10 Z" fill="url(#mograd)" fill-rule="evenodd" clip-path="url(#matras)"/></g></g><g class="letra-d"><path d="M330,235 L590,235 A265,265 0 0 1 590,765 L400,765 L455,680 L590,680 A180,180 0 0 0 590,320 L400,320 Z" fill="url(#mdgrad)"/></g><g class="estrella"><polygon points="455,505 518.4,145.5 408,437.8" fill="url(#mluz)"/><polygon points="455,505 518.4,145.5 522.2,458" fill="url(#msombra)"/><polygon points="455,505 750.4,557.1 522.2,458" fill="url(#mluz)"/><polygon points="455,505 750.4,557.1 502,572.2" fill="url(#msombra)"/><polygon points="455,505 389.4,877.3 387.8,552" fill="url(#mluz)"/><polygon points="455,505 389.4,877.3 502,572.2" fill="url(#msombra)"/><polygon points="455,505 137.9,449.1 408,437.8" fill="url(#mluz)"/><polygon points="455,505 137.9,449.1 387.8,552" fill="url(#msombra)"/></g><g class="orbita-frente"><g transform="translate(500,545) rotate(-18)"><path d="M-440,0 A440,128 0 1 0 440,0 A440,128 0 1 0 -440,0 Z M-424,-10 A424,100 0 1 0 424,-10 A424,100 0 1 0 -424,-10 Z" fill="url(#mograd)" fill-rule="evenodd" clip-path="url(#mfrente)"/></g></g></g></svg>
